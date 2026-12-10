@@ -1,3 +1,9 @@
+## [2.5.1](https://github.com/feddguti-hub/morphe-patches/compare/v2.5.0...v2.5.1) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* **youtube:** repair embedded MicroG account sign-in ([4703a26](https://github.com/feddguti-hub/morphe-patches/commit/4703a26a1c0728054e7c2dd2142415e4b2ee6824))
+
 ## [2.5.0](https://github.com/MorpheApp/morphe-patches/compare/v2.4.0...v2.5.0) (2026-12-04)
 
 ### ✨ New Features
